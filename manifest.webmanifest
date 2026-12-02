@@ -1,0 +1,16 @@
+{
+  "name": "Trout Pattern Log",
+  "short_name": "Trout Log",
+  "description": "에리어 트라우트 조행 기록과 개인 패턴 분석",
+  "lang": "ko-KR",
+  "start_url": "./index.html#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f2f4ef",
+  "theme_color": "#14231f",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
